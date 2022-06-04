@@ -10,10 +10,6 @@ Skylab v2 has the intention of replacing the pre-existing [Skylab](https://nussk
 2. To improve pre-existing features to support the UX of administrators
 3. To revamp the existing UI to provide a more intuitive workflow for all users of the platform.
 
-## Project Setup
-
-If you have not already setup the project on your system, please proceed to the [GitHub repo](https://github.com/orbital-skylab/skylab-frontend) and view the README's installation and startup guide on how to setup the project.
-
 ## Documentation
 
 > This GitHub Wiki is for all documentation related to requirements, design choices, and practices of the codebase.
