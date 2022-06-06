@@ -18,5 +18,5 @@
 ### Project Workflow
 - [Team Members and Structure](https://github.com/orbital-skylab/skylab-frontend/wiki/Team-Structure)
 - [Git Workflow](https://github.com/orbital-skylab/skylab-frontend/wiki/Git-Workflow)
-- [Issue Tracking]
-- 
+- [Issue Tracking](https://github.com/orbital-skylab/skylab-frontend/wiki/Issue-Tracking)
+- [Work Breakdown](https://github.com/orbital-skylab/skylab-frontend/wiki/Work-Breakdown)
