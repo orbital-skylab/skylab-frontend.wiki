@@ -1,1 +1,3 @@
-[Home](https://github.com/orbital-skylab/skylab-frontend/wiki)
+[1. Home](https://github.com/orbital-skylab/skylab-frontend/wiki)
+[2. Project Setup](https://github.com/orbital-skylab/skylab-frontend/wiki/Project-Setup)
+[3. Folder Structure](https://github.com/orbital-skylab/skylab-frontend/wiki/Folder-Structure)
