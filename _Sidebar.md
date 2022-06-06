@@ -1,10 +1,18 @@
 ## NUS Skylab v2 - Frontend
-1. [Home](https://github.com/orbital-skylab/skylab-frontend/wiki)
-2. [Project Setup](https://github.com/orbital-skylab/skylab-frontend/wiki/Project-Setup)
-3. [Folder Structure](https://github.com/orbital-skylab/skylab-frontend/wiki/Folder-Structure)
-4. [Tech Stack](https://github.com/orbital-skylab/skylab-frontend/wiki/Tech-Stack)
-5. [ESLint and Prettier](https://github.com/orbital-skylab/skylab-frontend/wiki/ESLint-and-Prettier)
-6. [Features](https://github.com/orbital-skylab/skylab-frontend/wiki/Features)
-7. [Abstractions](https://github.com/orbital-skylab/skylab-frontend/wiki/Abstractions)
-8. [Dependencies](https://github.com/orbital-skylab/skylab-frontend/wiki/Dependencies)
-9. [Non-Functional Requirements](https://github.com/orbital-skylab/skylab-frontend/wiki/Non-Functional-Requirements-(NFRs))
+
+### Introduction
+- [Home](https://github.com/orbital-skylab/skylab-frontend/wiki)
+- [Project Setup](https://github.com/orbital-skylab/skylab-frontend/wiki/Project-Setup)
+
+### Project Organization
+- [Folder Structure](https://github.com/orbital-skylab/skylab-frontend/wiki/Folder-Structure)
+- [ESLint and Prettier](https://github.com/orbital-skylab/skylab-frontend/wiki/ESLint-and-Prettier)
+- [Tech Stack](https://github.com/orbital-skylab/skylab-frontend/wiki/Tech-Stack)
+- [Dependencies](https://github.com/orbital-skylab/skylab-frontend/wiki/Dependencies)
+
+### Project Requirements
+- [Features](https://github.com/orbital-skylab/skylab-frontend/wiki/Features)
+- [Abstractions](https://github.com/orbital-skylab/skylab-frontend/wiki/Abstractions)
+- [Non-Functional Requirements](https://github.com/orbital-skylab/skylab-frontend/wiki/Non-Functional-Requirements-(NFRs))
+
+### Project Workflow
