@@ -16,3 +16,7 @@
 - [Non-Functional Requirements](https://github.com/orbital-skylab/skylab-frontend/wiki/Non-Functional-Requirements-(NFRs))
 
 ### Project Workflow
+- [Team Members and Structure](https://github.com/orbital-skylab/skylab-frontend/wiki/Team-Structure)
+- [Git Workflow](https://github.com/orbital-skylab/skylab-frontend/wiki/Git-Workflow)
+- [Issue Tracking]
+- 
