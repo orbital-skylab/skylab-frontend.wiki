@@ -5,7 +5,7 @@
 - [Project Setup](https://github.com/orbital-skylab/skylab-frontend/wiki/Project-Setup)
 
 ### Project Organization
-- [Feature List and Timeline](https://github.com/orbital-skylab/skylab-frontend/wiki/Featue-List-and-Timeline)
+- [Feature List and Timeline](https://github.com/orbital-skylab/skylab-frontend/wiki/Feature-List-and-Timeline)
 - [Folder Structure](https://github.com/orbital-skylab/skylab-frontend/wiki/Folder-Structure)
 - [ESLint and Prettier](https://github.com/orbital-skylab/skylab-frontend/wiki/ESLint-and-Prettier)
 - [Tech Stack](https://github.com/orbital-skylab/skylab-frontend/wiki/Tech-Stack)
