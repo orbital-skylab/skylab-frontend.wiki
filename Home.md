@@ -27,9 +27,11 @@ This includes requirements such as:
 
 - Non functional requirements
 - Features of the application
+- Timeline of when the features will be completed
 
 This includes practices followed such as:
 - Our team and team structure
 - Our issue tracking system
 - Our Git workflow and conventions (eg. branch and commit naming)
-- Our work breakdown structure
+- Our testing methodology
+- Our usage of CI/CD technologies
