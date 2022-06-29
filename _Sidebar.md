@@ -22,6 +22,3 @@
 - [Issue Tracking](https://github.com/orbital-skylab/skylab-frontend/wiki/Issue-Tracking)
 - [System Testing](https://github.com/orbital-skylab/skylab-frontend/wiki/System-Testing)
 - [Continuous Integration and Deployment (CI/CD)](https://github.com/orbital-skylab/skylab-frontend/wiki/Continuous-Integration-and-Continuous-Deployment-(CI-CD))
-
-### Project Workflow
-- [Work Breakdown](https://github.com/orbital-skylab/skylab-frontend/wiki/Work-Breakdown)
