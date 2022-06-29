@@ -3,6 +3,7 @@
 ### Introduction
 - [Home](https://github.com/orbital-skylab/skylab-frontend/wiki)
 - [Project Setup](https://github.com/orbital-skylab/skylab-frontend/wiki/Project-Setup)
+- [Team Members and Structure](https://github.com/orbital-skylab/skylab-frontend/wiki/Team-Structure)
 
 ### Project Organization
 - [Feature List and Timeline](https://github.com/orbital-skylab/skylab-frontend/wiki/Feature-List-and-Timeline)
@@ -17,10 +18,10 @@
 - [Non-Functional Requirements](https://github.com/orbital-skylab/skylab-frontend/wiki/Non-Functional-Requirements-(NFRs))
 
 ### Project Development
-- [System Testing](https://github.com/orbital-skylab/skylab-frontend/wiki/System-Testing)
-
-### Project Workflow
-- [Team Members and Structure](https://github.com/orbital-skylab/skylab-frontend/wiki/Team-Structure)
 - [Git Workflow](https://github.com/orbital-skylab/skylab-frontend/wiki/Git-Workflow)
 - [Issue Tracking](https://github.com/orbital-skylab/skylab-frontend/wiki/Issue-Tracking)
+- [System Testing](https://github.com/orbital-skylab/skylab-frontend/wiki/System-Testing)
+- [Continuous Integration and Deployment (CI/CD)](https://github.com/orbital-skylab/skylab-frontend/wiki/Continuous-Integration-and-Continuous-Deployment-(CI-CD))
+
+### Project Workflow
 - [Work Breakdown](https://github.com/orbital-skylab/skylab-frontend/wiki/Work-Breakdown)
