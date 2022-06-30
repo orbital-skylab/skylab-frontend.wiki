@@ -1,8 +1,26 @@
 # Feature Summary
 
+For the features, we decided to organize them by pages (like a sitemap) so that is easier to understand the flow of the system by how the website will be structured
+
 |ID |Feature |Priority| Status|
 | --- | --- | --- | --- |
-| 1 |W | w | W|
+| 1 |Cohorts Page | P0 | Completed|
+| 2 |Users Page | P0 | Completed|
+| 3 |Deadlines Page | P0 | Completed|
+| 4 |Deadline Details Page | P0 | In progress|
+| 5 |Sign In Page | P0 | Completed|
+| 6 |Reset Password Page | P1 | Completed|
+| 7 |Change Password Page | P1 | Completed|
+| 8 |Projects List Page | P1 | In progress|
+| 9 |Project Details Page | P0 | In progress |
+| 10 |Project Gallery Page | P1 | Blocked (Requires submissions)|
+| 11 |Staff Page | P2 | Completed|
+| 12 |Student Dashboard | P0 | Next milestone|
+| 13 |Adviser Dashboard | P0 |  Next milestone|
+| 14 |Mentor Dashboard | P0 |  Next milestone|
+| 15 |Applications Page | P3 | Next milestone|
+| 16 |Forum Page | P2 | Next milestone|
+| 17 |Profile Page | P2 | Completed|
 
 # Feature List with User Stories
 
