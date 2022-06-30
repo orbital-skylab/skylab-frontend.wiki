@@ -18,11 +18,10 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 | 12 |Student Dashboard | P0 | Next milestone|
 | 13 |Adviser Dashboard | P0 |  Next milestone|
 | 14 |Mentor Dashboard | P0 |  Next milestone|
-| 15 |Applications Page | P3 | Next milestone|
-| 16 |Forum Page | P2 | Next milestone|
-| 17 |Profile Page | P2 | Completed|
-| 18 |Evaluation Group Page | P0 | Next milestone|
-| 19 |All Submissions Page | P0 | Next milestone|
+| 15 |Administrator Dashboard | P0 |  Next milestone|
+| 16 |Applications Page | P3 | Next milestone|
+| 17 |Forum Page | P2 | Next milestone|
+| 18 |Profile Page | P2 | Completed|
 
 # Feature List with User Stories
 
