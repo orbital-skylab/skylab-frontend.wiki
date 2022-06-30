@@ -6,7 +6,6 @@
 - [Team Members and Structure](https://github.com/orbital-skylab/skylab-frontend/wiki/Team-Structure)
 
 ### Project Organization
-- [Feature List and Timeline](https://github.com/orbital-skylab/skylab-frontend/wiki/Feature-List-and-Timeline)
 - [Folder Structure](https://github.com/orbital-skylab/skylab-frontend/wiki/Folder-Structure)
 - [ESLint and Prettier](https://github.com/orbital-skylab/skylab-frontend/wiki/ESLint-and-Prettier)
 - [Tech Stack](https://github.com/orbital-skylab/skylab-frontend/wiki/Tech-Stack)
@@ -14,6 +13,7 @@
 
 ### Project Requirements
 - [Features](https://github.com/orbital-skylab/skylab-frontend/wiki/Features)
+- [Feature List and Timeline](https://github.com/orbital-skylab/skylab-frontend/wiki/Feature-List-and-Timeline)
 - [Non-Functional Requirements](https://github.com/orbital-skylab/skylab-frontend/wiki/Non-Functional-Requirements-(NFRs))
 
 ### Project Development
