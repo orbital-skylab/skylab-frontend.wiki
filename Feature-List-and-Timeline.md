@@ -1,4 +1,10 @@
-# Feature List
+# Feature Summary
+
+|ID |Feature |Priority| Status|
+| --- | --- | --- | --- |
+| 1 |W | w | W|
+
+# Feature List with User Stories
 
 ### Student Dashboard [P0]
 
