@@ -1,17 +1,4 @@
-## Overview
-
-### Purpose
-
-NUS Skylab is a platform built using Ruby on Rails used to conduct NUS Orbital (CP2106), a self-directed software engineering project module during the summer for year 1 NUS students. Our goal is to redevelop the platform with a modern JavaScript tech stack so as to
-
-- Improve maintainability by future developers working on the platform
-- Improve the UI of the website and UX of Orbital staff, mentors, advisers and students
-
-### Links
-
-- [GitHub](https://github.com/orbital-skylab)
-
-## Feature List
+# Feature List
 
 ### Student Dashboard [P0]
 
@@ -125,8 +112,9 @@ NUS Skylab is a platform built using Ruby on Rails used to conduct NUS Orbital (
 33. - [ ] As a user, I can directly access the profiles of the author or commentors of the post I am currently viewing
 34. - [ ] As a user, I can search and filter posts
 
+___
 
-## Timeline
+# Timeline
 
 ### Sprint 1 (9 May - 22 May)
 
@@ -286,21 +274,3 @@ NUS Skylab is a platform built using Ruby on Rails used to conduct NUS Orbital (
 
 #### 19. Deployment 
     
-## Specifications
-
-### Tech Stack And Services
-
-#### Tech Stack
-
-|Frontend   |Backend   |Infrastructure|Project Management|
-|-----------|----------|--------------|------------------|
-|Next.js    |Express.js|Docker        |Jira              |
-|TailwindCSS|PostreSQL |Nginx         |GitHub Wiki       |
-|Jest       |Prisma    |PM2           |Google Docs       |
-
-
-#### Service Cost Analysis
-
-|Service                                          |Purpose                      |Cost     | 
-|-------------------------------------------------|-----------------------------|---------|
-|[Sendinblue](https://www.sendinblue.com/pricing/)|Sending emails in bulk       |$29/month|
