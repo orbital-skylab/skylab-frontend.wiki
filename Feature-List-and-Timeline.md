@@ -37,49 +37,55 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 
 6. - [ ] As an adviser, I can view all the projects that I am responsible for and their submissions
 6. - [ ] As an adviser, I can evaluate submissions of the projects I am responsible for 
-7. - [ ] As an adviser, I can setup evaluation relationship between projects 
 8. - [ ] As an adviser, I can submit my answers to evaluation or deadline forms'
 9. - [ ] As an adviser, I can edit my answers submitted answers before the due date
 10. - [ ] As an adviser, I can view the milestone submissions of all the teams that I am responsible for
 20. - [ ] As an administrator, I can view all evaluation responses identify which teams have yet to submit
 21. - [ ] As an adviser, I can view the peer evaluations submitted by the teams I am responsible for
+22. - [ ] As an adviser, I can create evaluation groups for projects that I am responsible for
+23. - [ ] As an adviser, I can edit the evaluation groups that I had created
+24. - [ ] As an adviser, I can delete the evaluation groups that I had created
 
 ### Mentor Dashboard [P0]
 
-14. - [ ] As a mentor, I can view the milestone submissions of all the teams that I am responsible for
+16. - [ ] As a mentor, I can view the milestone submissions of all the teams that I am responsible for
 11. - [ ] As a mentor, I can view prospective projects and decide whether or not to mentor them
+
+### Administrator Dashboard [P0]
+
+18. - [ ] As an administrator, I can view all submissions for all deadlines
 
 ### Projects List Page [P1]
 
-16. - [ ] As an administrator, I can view the level of achievement, students, advisers and mentors of all projects
+19. - [ ] As an administrator, I can view the level of achievement, students, advisers and mentors of all projects
 13. - [ ] As an administrator, I can delete projects
 14. - [ ] As an administrator, I can view the submissions of all projects
 
 ### Project Details Page [P0]
 
-19. - [ ] As a student, I can view my project's details
+22. - [ ] As a student, I can view my project's details
 9. - [ ] As an adviser, I can modify my project's details change their level of achievement
 11. - [ ] As a mentor or adviser, I can view all the projects that I am responsible for
 
 ### Project Gallery Page [P1]
 
-22. - [ ] As a user, I can view all projects' posters and videos across all levels of achievement and cohorts
+25. - [ ] As a user, I can view all projects' posters and videos across all levels of achievement and cohorts
 2. - [ ] As a user, I can search and filter projects and their projects
 
 ### Staff Page [P2]
 
-24. - [x] As a user, I can view all staff involved in Orbital across all cohorts and get their contact information
+27. - [x] As a user, I can view all staff involved in Orbital across all cohorts and get their contact information
 
 ### Cohorts Page [P0]
 
-25. - [x] As an administrator, I can add new cohorts with specific start and end dates
+28. - [x] As an administrator, I can add new cohorts with specific start and end dates
 2. - [x] As an administrator, I can view all cohorts as well as their respective start and end dates
 3. - [ ] As an administrator, I can edit the start and end date of cohorts
 4. - [ ] As an administrator, I can delete cohorts
 
 ### Users Page [P0]
 
-29. - [x] As an administrator, I can view roles of all accounts
+32. - [x] As an administrator, I can view roles of all accounts
 2. - [x] As an administrator, I can create new accounts with roles in current or future cohorts
 3. - [x] As an administrator, I can batch create new accounts with student role in current or future cohorts
 4. - [ ] As an administrator, I can batch add the adviser role to existing users in current or future cohorts
@@ -90,44 +96,44 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 
 ### Deadlines Page [P0]
 
-37. - [x] As an administrator, I can add new deadlines with due dates
+40. - [x] As an administrator, I can add new deadlines with due dates
 13. - [x] As an administrator, I can view all deadlines by cohort
 16. - [x] As an administrator, I can edit the due date of deadlines
 16. - [x] As an administrator, I can delete deadlines
 
 ### Deadline Details Page [P0]
 
-41. - [ ] As an administrator, I can view a deadline's forms
+44. - [ ] As an administrator, I can view a deadline's forms
 14. - [ ] As an administrator, I can add forms (a list of questions)
 15. - [ ] As an administrator, I can choose which questions should be anonymous
 17. - [ ] As an administrator, I can edit the forms of any future deadine
 
 ### Profile Page [P2]
 
-45. - [x] As a user, I can view any user's profile details
+48. - [x] As a user, I can view any user's profile details
 27. - [x] As a user, I can edit my own user profile details
 
 ### Sign In Page [P0]
 
-47. - [x] As a user, I can sign into the platform
+50. - [x] As a user, I can sign into the platform
 
 ### Reset Password Page [P1]
 
-48. - [ ] As a user, I can reset my password which emails me the new generated password
+51. - [ ] As a user, I can reset my password which emails me the new generated password
 
 ### Change Password Page [P1]
 
-49. - [ ] As a user, I can change my password by using my old password 
+52. - [ ] As a user, I can change my password by using my old password 
 
 ### Applications Page [P3] (KIV)
 
-50. - [ ] As an aspiring orbitee, I can submit my proposal directly via Skylab
+53. - [ ] As an aspiring orbitee, I can submit my proposal directly via Skylab
 36. - [ ] As an administrator, I can view all submitted proposals
 37. - [ ] As an administrator, I can accept or reject proposals
 
 ### Forum Page [P2] (KIV)
 
-53. - [ ] As an administrator, I can delete posts which violate rules or protocols
+56. - [ ] As an administrator, I can delete posts which violate rules or protocols
 27. - [ ] As a user, I can create posts on the forum
 28. - [ ] As a user, I can edit my posts on the forum
 29. - [ ] As a user, I can delete my posts on the forum
@@ -168,7 +174,7 @@ ___
     - [x] User data loading state
     - [x] Sign in function
     - [x] Sign out function
-    - [ ] Reset Password function 
+    - [x] Reset Password function 
 
 #### 3. Reausable UI Components :heavy_check_mark: 
 - [x] Responsive navbar
@@ -223,7 +229,7 @@ ___
 
 #### 8. Users Page :white_check_mark: **[1 subtask remaining]**
 
-- [ ] Set up user endpoints on server side to provide data of all users
+- [x] Set up user endpoints on server side to provide data of all users
 - [x] Set up administrator endpoints to allow updates to the role of a specific user
 - [x] Set up administrator endpoints to allow updates to the role of a batch of users
 - [x] List display of all users
@@ -237,6 +243,8 @@ ___
 
 #### 9. Deadlines :heavy_check_mark:
 
+- [x] Create questions schema and table in Prisma
+- [x] Create options schema and table in Prisma
 - [x] Create deadlines schema and table in Prisma
 - [x] Set up deadlines endpoints on server side to provide milestone data 
 - [x] Set up deadlines enpoints on server side to allow creation of deadlines
@@ -253,13 +261,6 @@ ___
 - [x] Add a link to [orbital.comp.nus.edu.sg](orbital.comp.nus.edu.sg)
 
 ### Sprint 4 (23 June - 8 July)
-
-#### 11. Submissions :heavy_check_mark: 
-- [x] Create questions schema and table in Prisma
-- [x] Create answers schema and table in Prisma
-- [x] Create options schema and table in Prisma
-- [x] Create submitter schema and table in Prisma
-- [x] Create submissions schema and table in Prisma
 
 #### 12. Projects :white_check_mark: 
 - [ ] Set up projects endpoints on server side to allow updates to details of projects
@@ -284,8 +285,39 @@ ___
 - [x] Connect to cohorts endpoints on client side to delete cohorts 
 
 #### 14. Deadline Details Page :white_check_mark: 
+- [ ] Set up deadlines endpoints on server side to provide due date and description of deadlines
+- [ ] Set up deadlines endpoints on server side to allow updates to due date and description of deadlines
+- [ ] Set up deadlines endpoints on server side to allow addition of questions to a deadline
+- [ ] Set up deadlines endpoints on server side to allow deletion of questions from a deadline
+- [ ] Set up deadlines endpoints on server side to allow updates to questions of a deadline and their type
+- [ ] Set up deadlines endpoints on server side to allow addition of options to questions of a deadline
+- [ ] Set up deadlines endpoints on server side to allow updates to the options of questions of a deadline
+- [ ] Set up deadlines endpoints on server side to allow deletion of options from questions of a deadline
+- [ ] Display due date, description, questions (together with respective options) of a deadline
+- [ ] Only allow administators to access this page
+- [ ] Connect to deadlines endpoints on client side to receive deadline details
+- [ ] Connect to deadlines endpoints on client side to update deadline details
+- [ ] Connect to deadlines endpoints on client side to add questions to deadlines
+- [ ] Connect to deadlines endpoints on client side to delete questions from deadlines
+- [ ] Connect to deadlines endpoints on client side to update questions and question types
+- [ ] Connect to deadlines endpoints on client side to add options to questions of a deadline
+- [ ] Connect to deadlines endpoints on client side to update options to questions of a deadline
+- [ ] Connect to deadlines endpoints on client side to delete options to questions of a deadline
 
 ### Sprint 5 (9 July - 22 July)
+
+#### 11. Submissions :heavy_check_mark: 
+- [x] Create answers schema and table in Prisma
+- [x] Create submitter schema and table in Prisma
+- [x] Create submissions schema and table in Prisma
+- [ ] Create evaluation groups schema and table in Prisma
+- [ ] Set up submissions endpoints on server side to provide evaluation group data
+- [ ] Set up submissions endpoints on server side to allow updates to evaluation groups
+- [ ] Set up submissions endpoints on server side to allow deletions of evaluation groups
+- [ ] Set up submissions endpoints on server side to allow submission of answers
+- [ ] Set up submissions endpoints on server side to allow updates to submitted answers
+- [ ] Create UI components for each question type
+- [ ] Render the correct components in the correct order for deadlines
 
 #### 15. Student Dashboard
 
@@ -298,4 +330,3 @@ ___
 #### 18. Migration
 
 #### 19. Deployment 
-    
