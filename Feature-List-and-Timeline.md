@@ -7,12 +7,12 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 | 1 |Cohorts Page | P0 | Completed|
 | 2 |Users Page | P0 | Completed|
 | 3 |Deadlines Page | P0 | Completed|
-| 4 |Deadline Details Page | P0 | In progress|
+| 4 |Deadline Details Page | P0 | Completed|
 | 5 |Sign In Page | P0 | Completed|
-| 6 |Reset Password Page | P1 | Completed|
-| 7 |Change Password Page | P1 | Completed|
-| 8 |Projects List Page | P1 | In progress|
-| 9 |Project Details Page | P0 | In progress |
+| 6 |Reset Password Page | P1 | Completed |
+| 7 |Change Password Page | P1 | Completed |
+| 8 |Projects List Page | P1 | Completed |
+| 9 |Project Details Page | P0 | Completed |
 | 10 |Project Gallery Page | P1 | Blocked (Requires submissions)|
 | 11 |Staff Page | P2 | Completed|
 | 12 |Student Dashboard | P0 | Next milestone|
@@ -23,19 +23,22 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 | 17 |Forum Page | P2 | Next milestone|
 | 18 |Profile Page | P2 | Completed|
 
+---
+
 # Feature List with User Stories
 
 ### Student Dashboard [P0]
 
 1. - [ ] As a student, I can view all my upcoming deadlines and their due dates 
-2. - [ ] As a student, I can submit my answers to evaluation or deadline forms
-3. - [ ] As a student, I can edit my answers submitted answers before the due date
-4. - [ ] As a student, I can view my evaluations from other teams
-5. - [ ] As a student, I can view submissions from other teams in my evaluation group
+2. - [ ] As a student, I can view the questions of a deadline
+3. - [ ] As a student, I can submit my answers to deadlines
+4. - [ ] As a student, I can edit my submitted answers (should we block edits after deadline?)
+5. - [ ] As a student, I can view the evaluations that I have received
+6. - [ ] As a student, I can view submissions from other teams in my evaluation group
 
 ### Adviser Dashboard [P0]
 
-6. - [ ] As an adviser, I can view all the projects that I am responsible for and their submissions
+7. - [ ] As an adviser, I can view all the projects that I am responsible for and their submissions
 6. - [ ] As an adviser, I can evaluate submissions of the projects I am responsible for 
 8. - [ ] As an adviser, I can submit my answers to evaluation or deadline forms'
 9. - [ ] As an adviser, I can edit my answers submitted answers before the due date
@@ -45,85 +48,82 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 22. - [ ] As an adviser, I can create evaluation groups for projects that I am responsible for
 23. - [ ] As an adviser, I can edit the evaluation groups that I had created
 24. - [ ] As an adviser, I can delete the evaluation groups that I had created
+25. - [ ] As an adviser, I can view all the projects that I am responsible for
 
 ### Mentor Dashboard [P0]
 
-16. - [ ] As a mentor, I can view the milestone submissions of all the teams that I am responsible for
+18. - [ ] As a mentor, I can view the milestone submissions of all the teams that I am responsible for
 11. - [ ] As a mentor, I can view prospective projects and decide whether or not to mentor them
+12. - [ ] As an mentor, I can view all the projects that I am responsible for
 
 ### Administrator Dashboard [P0]
 
-18. - [ ] As an administrator, I can view all submissions for all deadlines
+21. - [ ] As an administrator, I can view all submissions for all deadlines
 
 ### Projects List Page [P1]
 
-19. - [ ] As an administrator, I can view the level of achievement, students, advisers and mentors of all projects
+22. - [ ] As an administrator, I can view the level of achievement, students, advisers and mentors of all projects
 13. - [ ] As an administrator, I can delete projects
-14. - [ ] As an administrator, I can view the submissions of all projects
+
 
 ### Project Details Page [P0]
 
-22. - [ ] As a student, I can view my project's details
-9. - [ ] As an adviser, I can modify my project's details change their level of achievement
-11. - [ ] As a mentor or adviser, I can view all the projects that I am responsible for
+24. - [ ] As a student, I can view my project's id, name, students, adviser, mentor, proposal pdf and level of achievement
+9. - [ ] As an adviser, I can modify the level of achievement of projects that I am responsible for
 
 ### Project Gallery Page [P1]
 
-25. - [ ] As a user, I can view all projects' posters and videos across all levels of achievement and cohorts
-2. - [ ] As a user, I can search and filter projects and their projects
+26. - [ ] As a user, I can view all projects' posters and videos across all levels of achievement and cohorts
+2. - [ ] As a user, I can search and filter projects
 
 ### Staff Page [P2]
 
-27. - [x] As a user, I can view all staff involved in Orbital across all cohorts and get their contact information
+28. - [ ] As a user, I can view all staff involved in Orbital across all cohorts and get their contact information
 
-### Cohorts Page [P0]
+### Manage Cohorts Page [P0]
 
-28. - [x] As an administrator, I can add new cohorts with specific start and end dates
-2. - [x] As an administrator, I can view all cohorts as well as their respective start and end dates
+29. - [ ] As an administrator, I can add new cohorts with specific start and end dates
+2. - [ ] As an administrator, I can view all cohorts as well as their respective start and end dates
 3. - [ ] As an administrator, I can edit the start and end date of cohorts
 4. - [ ] As an administrator, I can delete cohorts
 
-### Users Page [P0]
+### Manage Users Page [P0]
 
-32. - [x] As an administrator, I can view roles of all accounts
-2. - [x] As an administrator, I can create new accounts with roles in current or future cohorts
-3. - [x] As an administrator, I can batch create new accounts with student role in current or future cohorts
-4. - [ ] As an administrator, I can batch add the adviser role to existing users in current or future cohorts
-5. - [x] As an administrator, I can add roles to existing accounts in current or future cohorts
-6. - [ ] As an administrator, I can delete roles from existing accounts in current or future cohorts
-7. - [x] As an administrator, I can edit the role information of existing accounts in current or future cohorts
-8. - [x] As an administrator, I can select an account to preview the website as
+33. - [ ] As an administrator, I can view roles of all accounts
+2. - [ ] As an administrator, I can create new accounts with a specific role
+3. - [ ] As an administrator, I can batch create new accounts with student role
+4. - [ ] As an administrator, I can batch create new accounts with mentor role
+5. - [ ] As an administrator, I can batch add the adviser role to existing users
+6. - [ ] As an administrator, I can add roles to existing accounts
+7. - [ ] As an administrator, I can delete roles from existing accounts
+8. - [ ] As an administrator, I can edit the role information of existing accounts
+9. - [ ] As an administrator, I can select an account to preview the website as
 
 ### Deadlines Page [P0]
 
-40. - [x] As an administrator, I can add new deadlines with due dates
-13. - [x] As an administrator, I can view all deadlines by cohort
-16. - [x] As an administrator, I can edit the due date of deadlines
-16. - [x] As an administrator, I can delete deadlines
+42. - [ ] As an administrator, I can add new deadlines with due dates
+13. - [ ] As an administrator, I can view all deadlines by cohort
+16. - [ ] As an administrator, I can edit the due date of deadlines
+16. - [ ] As an administrator, I can delete deadlines
 
 ### Deadline Details Page [P0]
 
-44. - [ ] As an administrator, I can view a deadline's forms
-14. - [ ] As an administrator, I can add forms (a list of questions)
+46. - [ ] As an administrator, I can view a deadline's questions
+14. - [ ] As an administrator, I can add/edit/delete questions from a deadline
 15. - [ ] As an administrator, I can choose which questions should be anonymous
-17. - [ ] As an administrator, I can edit the forms of any future deadine
 
 ### Profile Page [P2]
 
-48. - [x] As a user, I can view any user's profile details
-27. - [x] As a user, I can edit my own user profile details
+49. - [ ] As a user, I can view any user's profile details
+27. - [ ] As a user, I can edit my own user profile details
 
 ### Sign In Page [P0]
 
-50. - [x] As a user, I can sign into the platform
+51. - [ ] As a user, I can sign into the platform
 
 ### Reset Password Page [P1]
 
-51. - [ ] As a user, I can reset my password which emails me the new generated password
-
-### Change Password Page [P1]
-
-52. - [ ] As a user, I can change my password by using my old password 
+52. - [ ] As a user, I can reset my password which emails me the new generated password
 
 ### Applications Page [P3] (KIV)
 
@@ -149,116 +149,116 @@ ___
 
 ### Sprint 1 (9 May - 22 May)
 
-#### 1. Initialize Codebase :heavy_check_mark: 
-- [x] Create Next App
-- [x] Set up Material UI and global css file
-- [x] Create Express App
-- [x] Set up project folder structure
-- [x] Set up config files
-    - [x] Next
-    - [x] Typescript
-    - [x] Eslint
-    - [x] Prettier
+#### 1. Initialize Codebase :white_check_mark: 
+- [ ] Create Next App
+- [ ] Set up Material UI and global css file
+- [ ] Create Express App
+- [ ] Set up project folder structure
+- [ ] Set up config files
+    - [ ] Next
+    - [ ] Typescript
+    - [ ] Eslint
+    - [ ] Prettier
 
-#### 2. Authentication :white_check_mark: **[1 subtask remaining]**
-- [x] Create Firebase app
-- [x] Create user data schemas and tables in Prisma
-    - [x] Users
-    - [x] Students
-    - [x] Mentors
-    - [x] Advisers
-    - [x] Facilitators 
-- [x] Set up users endpoints to allow user creation in Prisma
-- [x] Set up auth context on client side
-    - [x] User data state
-    - [x] User data loading state
-    - [x] Sign in function
-    - [x] Sign out function
-    - [x] Reset Password function 
+#### 2. Authentication :white_check_mark:
+- [ ] Create Firebase app
+- [ ] Create user data schemas and tables in Prisma
+    - [ ] Users
+    - [ ] Students
+    - [ ] Mentors
+    - [ ] Advisers
+    - [ ] Facilitators 
+- [ ] Set up users endpoints to allow user creation in Prisma
+- [ ] Set up auth context on client side
+    - [ ] User data state
+    - [ ] User data loading state
+    - [ ] Sign in function
+    - [ ] Sign out function
+    - [ ] Reset Password function 
 
-#### 3. Reausable UI Components :heavy_check_mark: 
-- [x] Responsive navbar
-- [x] Footer
-- [x] Button
-- [x] Typography
-- [x] Form controls
-    - [x] Select
-    - [x] Radio
-    - [x] Input
+#### 3. Reausable UI Components :white_check_mark: 
+- [ ] Responsive navbar
+- [ ] Footer
+- [ ] Button
+- [ ] Typography
+- [ ] Form controls
+    - [ ] Select
+    - [ ] Radio
+    - [ ] Input
 
 ### Sprint 2 (23 May - 8 June)
 
-#### 4.  Landing Page :heavy_check_mark:
-- [x] About Orbital section
-- [x] Create projects schema and table in Prisma
-- [x] Seed past project data into Prisma
-- [x] Set up projects endpoints on server side to provide projects data
-- [x] Connect to projects endpoints on client side to receive projects data
+#### 4.  Landing Page :white_check_mark:
+- [ ] About Orbital section
+- [ ] Create projects schema and table in Prisma
+- [ ] Seed past project data into Prisma
+- [ ] Set up projects endpoints on server side to provide projects data
+- [ ] Connect to projects endpoints on client side to receive projects data
 
-#### 5. Staff Page :heavy_check_mark: 
-- [x] Set up staff endpoints on server side to provide staff data
-- [x] Grid display for all staff
-- [x] Tabs to filter staff by role
-- [x] Cohort selector 
-- [x] Search input for search by string matching
-- [x] Connect to staff endpoints on client side to receive staff data
+#### 5. Staff Page :white_check_mark: 
+- [ ] Set up staff endpoints on server side to provide staff data
+- [ ] Grid display for all staff
+- [ ] Tabs to filter staff by role
+- [ ] Cohort selector 
+- [ ] Search input for search by string matching
+- [ ] Connect to staff endpoints on client side to receive staff data
 
-#### 6. Projects Page :heavy_check_mark: 
-- [x] Create projects schema and table in prisma
-- [x] Seed past projects data into Prisma 
-- [x] Set up projects endpoints on server side to provide projects data
-- [x] Grid display for all projects
-- [x] Tabs to filter projects by level of achievement
-- [x] Cohort selector 
-- [x] Search input for search by string matching 
-- [x] Connect to projects endpoints on client side to receive projects data
+#### 6. Projects Page :white_check_mark: 
+- [ ] Create projects schema and table in prisma
+- [ ] Seed past projects data into Prisma 
+- [ ] Set up projects endpoints on server side to provide projects data
+- [ ] Grid display for all projects
+- [ ] Tabs to filter projects by level of achievement
+- [ ] Cohort selector 
+- [ ] Search input for search by string matching 
+- [ ] Connect to projects endpoints on client side to receive projects data
 
-#### 7. Profile Page :heavy_check_mark: 
-- [x] Set up user endpoints on server side to provide  data of a specific user
-- [x] Set up user endpoints on server side to allow updates to the data of a specific user 
-- [x] Display user info
-    - [x] Name
-    - [x] Profile picture
-    - [x] Team
-    - [x] Contact info
-- [x] Allow users to edit their own profiles 
-- [x] Connect to user endpoints on client side to receive data of a specific user
-- [x] Connect to user endpoints on client side to send updated data of a specific user
+#### 7. Profile Page :white_check_mark: 
+- [ ] Set up user endpoints on server side to provide  data of a specific user
+- [ ] Set up user endpoints on server side to allow updates to the data of a specific user 
+- [ ] Display user info
+    - [ ] Name
+    - [ ] Profile picture
+    - [ ] Team
+    - [ ] Contact info
+- [ ] Allow users to edit their own profiles 
+- [ ] Connect to user endpoints on client side to receive data of a specific user
+- [ ] Connect to user endpoints on client side to send updated data of a specific user
 
 ### Sprint 3 (9 June - 22 June)
 
-#### 8. Users Page :white_check_mark: **[1 subtask remaining]**
+#### 8. Users Page :white_check_mark:
 
-- [x] Set up user endpoints on server side to provide data of all users
-- [x] Set up administrator endpoints to allow updates to the role of a specific user
-- [x] Set up administrator endpoints to allow updates to the role of a batch of users
-- [x] List display of all users
-- [x] Allow administrators to edit user roles individually
-- [x] Allow administrators to edit user roles in batches 
-- [x] Allow administrators to create a new user with a specific role
-- [x] Allow administrators to preview the website from the perspective of any specific user
-- [x] Connect to user endpoints on client side to receive data of all users 
-- [x] Connect to user endpoints on client side to send updated role of a specific user
-- [x] Connect to user endpoints on client side to send updated role of a batch of users
+- [ ] Set up user endpoints on server side to provide data of all users
+- [ ] Set up administrator endpoints to allow updates to the role of a specific user
+- [ ] Set up administrator endpoints to allow updates to the role of a batch of users
+- [ ] List display of all users
+- [ ] Allow administrators to edit user roles individually
+- [ ] Allow administrators to edit user roles in batches 
+- [ ] Allow administrators to create a new user with a specific role
+- [ ] Allow administrators to preview the website from the perspective of any specific user
+- [ ] Connect to user endpoints on client side to receive data of all users 
+- [ ] Connect to user endpoints on client side to send updated role of a specific user
+- [ ] Connect to user endpoints on client side to send updated role of a batch of users
 
-#### 9. Deadlines :heavy_check_mark:
+#### 9. Deadlines :white_check_mark:
 
-- [x] Create questions schema and table in Prisma
-- [x] Create options schema and table in Prisma
-- [x] Create deadlines schema and table in Prisma
-- [x] Set up deadlines endpoints on server side to provide milestone data 
-- [x] Set up deadlines enpoints on server side to allow creation of deadlines
-- [x] Set up deadlines endpoints on server side to allow updates to data of deadlines
-- [x] Set up deadlines endpoints on server side to allow deletion of deadlines
-- [x] List display of all active deadlines with the option to view
-- [x] Give administrators the option to edit and delete active deadlines 
-- [x] Viewing a milestone displays all its deadlines and deliverables (forms)
-- [x] Connect to deadlines endpoints on client side to receive milestone data
-- [x] Connect to deadlines endpoints on client side to send updated milestone data
-- [x] Connect to deadlines endpoints on client side to delete future deadlines
+- [ ] Create questions schema and table in Prisma
+- [ ] Create options schema and table in Prisma
+- [ ] Create deadlines schema and table in Prisma
+- [ ] Set up deadlines endpoints on server side to provide milestone data 
+- [ ] Set up deadlines enpoints on server side to allow creation of deadlines
+- [ ] Set up deadlines endpoints on server side to allow updates to data of deadlines
+- [ ] Set up deadlines endpoints on server side to allow deletion of deadlines
+- [ ] List display of all active deadlines with the option to view
+- [ ] Give administrators the option to edit and delete active deadlines 
+- [ ] Viewing a milestone displays all its deadlines and deliverables (forms)
+- [ ] Connect to deadlines endpoints on client side to receive milestone data
+- [ ] Connect to deadlines endpoints on client side to send updated milestone data
+- [ ] Connect to deadlines endpoints on client side to delete future deadlines
 
-#### 10. Info Page :heavy_check_mark: 
-- [x] Add a link to [orbital.comp.nus.edu.sg](orbital.comp.nus.edu.sg)
+#### 10. Info Page :white_check_mark: 
+- [ ] Add a link to [orbital.comp.nus.edu.sg](orbital.comp.nus.edu.sg)
 
 ### Sprint 4 (23 June - 8 July)
 
@@ -272,17 +272,17 @@ ___
 - [ ] Allow advisers and administrators to edit level of achievement in Project Details Page
 - [ ] Allow administrators to delete projects in Projects List Page
 
-#### 13. Cohorts Page :heavy_check_mark:
-- [x] Create cohorts schema and table in Prisma
-- [x] Set up cohorts endpoints on server side to provide cohorts data
-- [x] Set up cohorts endpoints on server side to allow updates to data of cohorts
-- [x] Set up cohorts endpoints on server side to allow deletion of cohorts 
-- [x] List view of all cohorts showcasing start and end date 
-- [x] Allow administrator to edit start and end date of cohorts
-- [x] Allow administrator to delete cohorts 
-- [x] Connect to cohorts endpoints on client side to receive cohorts data
-- [x] Connect to cohorts endpoints on client side to send updated cohort data
-- [x] Connect to cohorts endpoints on client side to delete cohorts 
+#### 13. Cohorts Page :white_check_mark:
+- [ ] Create cohorts schema and table in Prisma
+- [ ] Set up cohorts endpoints on server side to provide cohorts data
+- [ ] Set up cohorts endpoints on server side to allow updates to data of cohorts
+- [ ] Set up cohorts endpoints on server side to allow deletion of cohorts 
+- [ ] List view of all cohorts showcasing start and end date 
+- [ ] Allow administrator to edit start and end date of cohorts
+- [ ] Allow administrator to delete cohorts 
+- [ ] Connect to cohorts endpoints on client side to receive cohorts data
+- [ ] Connect to cohorts endpoints on client side to send updated cohort data
+- [ ] Connect to cohorts endpoints on client side to delete cohorts 
 
 #### 14. Deadline Details Page :white_check_mark: 
 - [ ] Set up deadlines endpoints on server side to provide due date and description of deadlines
@@ -306,10 +306,10 @@ ___
 
 ### Sprint 5 (9 July - 22 July)
 
-#### 11. Submissions :heavy_check_mark: 
-- [x] Create answers schema and table in Prisma
-- [x] Create submitter schema and table in Prisma
-- [x] Create submissions schema and table in Prisma
+#### 15. Submissions :white_check_mark: 
+- [ ] Create answers schema and table in Prisma
+- [ ] Create submitter schema and table in Prisma
+- [ ] Create submissions schema and table in Prisma
 - [ ] Create evaluation groups schema and table in Prisma
 - [ ] Set up submissions endpoints on server side to provide evaluation group data
 - [ ] Set up submissions endpoints on server side to allow updates to evaluation groups
@@ -319,14 +319,18 @@ ___
 - [ ] Create UI components for each question type
 - [ ] Render the correct components in the correct order for deadlines
 
-#### 15. Student Dashboard
+#### 16. Student Dashboard
 
-#### 16. Mentor Dashboard
+#### 17. Mentor Dashboard
 
-#### 17. Adviser Dashboard
+#### 18. Adviser Dashboard
+
+#### 19. Administrator Dashboard
+
+#### 20. Forum 
 
 ### Sprint 6 (23 July - 8 August)
 
-#### 18. Migration
+#### 21. Migration
 
-#### 19. Deployment 
+#### 22. Deployment 
