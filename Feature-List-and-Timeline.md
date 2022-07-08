@@ -4,10 +4,10 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 
 |ID |Feature |Priority| Status|
 | --- | --- | --- | --- |
-| 1 |Cohorts Page | P0 | Completed|
-| 2 |Users Page | P0 | Completed|
-| 3 |Deadlines Page | P0 | Completed|
-| 4 |Deadline Details Page | P0 | Completed|
+| 1 |Manage Cohorts Page | P0 | Completed|
+| 2 |Manage Users Page | P0 | Completed|
+| 3 |Manage Deadlines Page | P0 | Completed|
+| 4 |Manage Deadline Details Page | P0 | Completed|
 | 5 |Sign In Page | P0 | Completed|
 | 6 |Reset Password Page | P1 | Completed |
 | 7 |Change Password Page | P1 | Completed |
@@ -28,7 +28,6 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 # Feature List with User Stories
 
 ### Student Dashboard [P0]
-
 1. - [ ] As a student, I can view all my upcoming deadlines and their due dates 
 2. - [ ] As a student, I can view the questions of a deadline
 3. - [ ] As a student, I can submit my answers to deadlines
@@ -60,34 +59,34 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 
 21. - [ ] As an administrator, I can view all submissions for all deadlines
 
-### Projects List Page [P1]
+### Projects List Page [P1] - √ Completed
 
 22. - [ ] As an administrator, I can view the level of achievement, students, advisers and mentors of all projects
 13. - [ ] As an administrator, I can delete projects
 
 
-### Project Details Page [P0]
+### Project Details Page [P0] - √ Completed
 
 24. - [ ] As a student, I can view my project's id, name, students, adviser, mentor, proposal pdf and level of achievement
 9. - [ ] As an adviser, I can modify the level of achievement of projects that I am responsible for
 
-### Project Gallery Page [P1]
+### Project Gallery Page [P1] - X Blocked
 
 26. - [ ] As a user, I can view all projects' posters and videos across all levels of achievement and cohorts
 2. - [ ] As a user, I can search and filter projects
 
-### Staff Page [P2]
+### Staff Page [P2] - √ Completed
 
 28. - [ ] As a user, I can view all staff involved in Orbital across all cohorts and get their contact information
 
-### Manage Cohorts Page [P0]
+### Manage Cohorts Page [P0] - √ Completed
 
 29. - [ ] As an administrator, I can add new cohorts with specific start and end dates
 2. - [ ] As an administrator, I can view all cohorts as well as their respective start and end dates
 3. - [ ] As an administrator, I can edit the start and end date of cohorts
 4. - [ ] As an administrator, I can delete cohorts
 
-### Manage Users Page [P0]
+### Manage Users Page [P0] - √ Completed
 
 33. - [ ] As an administrator, I can view roles of all accounts
 2. - [ ] As an administrator, I can create new accounts with a specific role
@@ -99,29 +98,29 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 8. - [ ] As an administrator, I can edit the role information of existing accounts
 9. - [ ] As an administrator, I can select an account to preview the website as
 
-### Deadlines Page [P0]
+### Manage Deadlines Page [P0] - √ Completed
 
 42. - [ ] As an administrator, I can add new deadlines with due dates
 13. - [ ] As an administrator, I can view all deadlines by cohort
 16. - [ ] As an administrator, I can edit the due date of deadlines
 16. - [ ] As an administrator, I can delete deadlines
 
-### Deadline Details Page [P0]
+### Manage Deadline Details Page [P0] - √ Completed
 
 46. - [ ] As an administrator, I can view a deadline's questions
 14. - [ ] As an administrator, I can add/edit/delete questions from a deadline
 15. - [ ] As an administrator, I can choose which questions should be anonymous
 
-### Profile Page [P2]
+### Profile Page [P2] - √ Completed
 
 49. - [ ] As a user, I can view any user's profile details
 27. - [ ] As a user, I can edit my own user profile details
 
-### Sign In Page [P0]
+### Sign In Page [P0] - √ Completed
 
 51. - [ ] As a user, I can sign into the platform
 
-### Reset Password Page [P1]
+### Reset Password Page [P1] - √ Completed
 
 52. - [ ] As a user, I can reset my password which emails me the new generated password
 
@@ -142,6 +141,9 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 32. - [ ] As a user, I can delete my comments in forum posts
 33. - [ ] As a user, I can directly access the profiles of the author or commentors of the post I am currently viewing
 34. - [ ] As a user, I can search and filter posts
+
+### Misc
+35. - [ ] The system can automatically download and re-upload submissions on a local server (images)/YouTube (videos) so that there are local copies of project submissions (for Liftoff and Splashdown)
 
 ___
 
