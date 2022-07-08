@@ -61,68 +61,70 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 
 ### Manage Projects List Page [P1] - √ Completed
 
-22. - [ ] As an administrator, I can view the level of achievement, students, advisers and mentors of all projects
-13. - [ ] As an administrator, I can delete projects
+22. - [x] As an administrator, I can view the level of achievement, students, advisers and mentors of all projects
+13. - [x] As an administrator, I can delete projects
 
 
 ### Project Details Page [P0] - √ Completed
 
-24. - [ ] As a student, I can view my project's id, name, students, adviser, mentor, proposal pdf and level of achievement
-9. - [ ] As an adviser, I can modify the level of achievement of projects that I am responsible for
+24. - [x] As a student, I can view my project's id, name, students, adviser, mentor, proposal pdf and level of achievement
+9. - [x] As an adviser, I can modify the level of achievement of projects that I am responsible for
 
 ### Project Gallery Page [P1] - X Blocked
 
-26. - [ ] As a user, I can view all projects' posters and videos across all levels of achievement and cohorts
-2. - [ ] As a user, I can search and filter projects
+26. - [x] As a user, I can view all projects' posters and videos across all levels of achievement and cohorts
+2. - [x] As a user, I can search and filter projects
+2. - [x] As a user, I can view a project's details
+3. - [ ] As a user, I can view a project's submissions
 
 ### Staff Page [P2] - √ Completed
 
-28. - [ ] As a user, I can view all staff involved in Orbital across all cohorts and get their contact information
+28. - [x] As a user, I can view all staff involved in Orbital across all cohorts and get their contact information
 
 ### Manage Cohorts Page [P0] - √ Completed
 
-29. - [ ] As an administrator, I can add new cohorts with specific start and end dates
-2. - [ ] As an administrator, I can view all cohorts as well as their respective start and end dates
-3. - [ ] As an administrator, I can edit the start and end date of cohorts
-4. - [ ] As an administrator, I can delete cohorts
+29. - [x] As an administrator, I can add new cohorts with specific start and end dates
+2. - [x] As an administrator, I can view all cohorts as well as their respective start and end dates
+3. - [x] As an administrator, I can edit the start and end date of cohorts
+4. - [x] As an administrator, I can delete cohorts that do not have any students
 
 ### Manage Users Page [P0] - √ Completed
 
-33. - [ ] As an administrator, I can view roles of all accounts
-2. - [ ] As an administrator, I can create new accounts with a specific role
-3. - [ ] As an administrator, I can batch create new accounts with student role
-4. - [ ] As an administrator, I can batch create new accounts with mentor role
-5. - [ ] As an administrator, I can batch add the adviser role to existing users
-6. - [ ] As an administrator, I can add roles to existing accounts
-7. - [ ] As an administrator, I can delete roles from existing accounts
-8. - [ ] As an administrator, I can edit the role information of existing accounts
-9. - [ ] As an administrator, I can select an account to preview the website as
+33. - [x] As an administrator, I can view roles of all accounts
+2. - [x] As an administrator, I can create new accounts with a specific role
+3. - [x] As an administrator, I can batch create new accounts with student role
+4. - [x] As an administrator, I can batch create new accounts with mentor role
+5. - [ ] As an administrator, I can batch attach the adviser role to existing users with student role
+6. - [x] As an administrator, I can add roles to existing accounts
+7. - [x] As an administrator, I can delete roles from existing accounts
+8. - [x] As an administrator, I can edit the role information of existing accounts
+9. - [x] As an administrator, I can select an account to preview the website as
 
 ### Manage Deadlines Page [P0] - √ Completed
 
-42. - [ ] As an administrator, I can add new deadlines with due dates
-13. - [ ] As an administrator, I can view all deadlines by cohort
-16. - [ ] As an administrator, I can edit the due date of deadlines
-16. - [ ] As an administrator, I can delete deadlines
+42. - [x] As an administrator, I can add new deadlines with due dates
+13. - [x] As an administrator, I can view all deadlines by cohort
+16. - [x] As an administrator, I can edit the due date of deadlines
+16. - [x] As an administrator, I can delete deadlines
 
 ### Manage Deadline Details Page [P0] - √ Completed
 
-46. - [ ] As an administrator, I can view a deadline's questions
-14. - [ ] As an administrator, I can add/edit/delete questions from a deadline
-15. - [ ] As an administrator, I can choose which questions should be anonymous
+46. - [x] As an administrator, I can view a deadline's questions
+14. - [x] As an administrator, I can add/edit/delete questions from a deadline
+15. - [x] As an administrator, I can choose which questions should be anonymous
 
 ### Profile Page [P2] - √ Completed
 
-49. - [ ] As a user, I can view any user's profile details
-27. - [ ] As a user, I can edit my own user profile details
+49. - [x] As a user, I can view any user's profile details
+27. - [x] As a user, I can edit my own user profile details
 
 ### Sign In Page [P0] - √ Completed
 
-51. - [ ] As a user, I can sign into the platform
+51. - [x] As a user, I can sign into the platform
 
 ### Reset Password Page [P1] - √ Completed
 
-52. - [ ] As a user, I can reset my password which emails me the new generated password
+52. - [x] As a user, I can reset my password which emails me the new generated password
 
 ### Applications Page [P3] - Next Milestone (User stories KIV)
 
@@ -144,6 +146,7 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 
 ### Misc - Next Milestone
 35. - [ ] The system can automatically download and re-upload submissions on a local server (images)/YouTube (videos) so that there are local copies of project submissions (for Liftoff and Splashdown)
+35. - [ ] As an administrator I can clone deadlines and their questions for a new cohort so I do not have to recreate all the questions
 
 ___
 
