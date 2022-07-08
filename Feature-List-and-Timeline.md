@@ -11,7 +11,7 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 | 5 |Sign In Page | P0 | Completed|
 | 6 |Reset Password Page | P1 | Completed |
 | 7 |Change Password Page | P1 | Completed |
-| 8 |Projects List Page | P1 | Completed |
+| 8 |Manage Projects List Page | P1 | Completed |
 | 9 |Project Details Page | P0 | Completed |
 | 10 |Project Gallery Page | P1 | Blocked (Requires submissions)|
 | 11 |Staff Page | P2 | Completed|
@@ -59,7 +59,7 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 
 21. - [ ] As an administrator, I can view all submissions for all deadlines
 
-### Projects List Page [P1] - √ Completed
+### Manage Projects List Page [P1] - √ Completed
 
 22. - [ ] As an administrator, I can view the level of achievement, students, advisers and mentors of all projects
 13. - [ ] As an administrator, I can delete projects
