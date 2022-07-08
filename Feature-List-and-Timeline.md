@@ -27,7 +27,7 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 
 # Feature List with User Stories
 
-### Student Dashboard [P0]
+### Student Dashboard [P0] - Next Milestone
 1. - [ ] As a student, I can view all my upcoming deadlines and their due dates 
 2. - [ ] As a student, I can view the questions of a deadline
 3. - [ ] As a student, I can submit my answers to deadlines
@@ -35,7 +35,7 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 5. - [ ] As a student, I can view the evaluations that I have received
 6. - [ ] As a student, I can view submissions from other teams in my evaluation group
 
-### Adviser Dashboard [P0]
+### Adviser Dashboard [P0] - Next Milestone
 
 7. - [ ] As an adviser, I can view all the projects that I am responsible for and their submissions
 6. - [ ] As an adviser, I can evaluate submissions of the projects I am responsible for 
@@ -49,13 +49,13 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 24. - [ ] As an adviser, I can delete the evaluation groups that I had created
 25. - [ ] As an adviser, I can view all the projects that I am responsible for
 
-### Mentor Dashboard [P0]
+### Mentor Dashboard [P0] - Next Milestone
 
 18. - [ ] As a mentor, I can view the milestone submissions of all the teams that I am responsible for
 11. - [ ] As a mentor, I can view prospective projects and decide whether or not to mentor them
 12. - [ ] As an mentor, I can view all the projects that I am responsible for
 
-### Administrator Dashboard [P0]
+### Administrator Dashboard [P0] - Next Milestone
 
 21. - [ ] As an administrator, I can view all submissions for all deadlines
 
@@ -124,13 +124,13 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 
 52. - [ ] As a user, I can reset my password which emails me the new generated password
 
-### Applications Page [P3] (KIV)
+### Applications Page [P3] - Next Milestone (User stories KIV)
 
 53. - [ ] As an aspiring orbitee, I can submit my proposal directly via Skylab
 36. - [ ] As an administrator, I can view all submitted proposals
 37. - [ ] As an administrator, I can accept or reject proposals
 
-### Forum Page [P2] (KIV)
+### Forum Page [P2] - Next Milestone (User Stories KIV)
 
 56. - [ ] As an administrator, I can delete posts which violate rules or protocols
 27. - [ ] As a user, I can create posts on the forum
@@ -142,7 +142,7 @@ For the features, we decided to organize them by pages (like a sitemap) so that 
 33. - [ ] As a user, I can directly access the profiles of the author or commentors of the post I am currently viewing
 34. - [ ] As a user, I can search and filter posts
 
-### Misc
+### Misc - Next Milestone
 35. - [ ] The system can automatically download and re-upload submissions on a local server (images)/YouTube (videos) so that there are local copies of project submissions (for Liftoff and Splashdown)
 
 ___
