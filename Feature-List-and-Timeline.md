@@ -318,6 +318,7 @@ ___
 - [ ] Set up submissions endpoints on server side to allow updates to submitted answers
 - [ ] Create UI components for each question type
 - [ ] Render the correct components in the correct order for deadlines
+- [ ] Save poster and video to skylab server
 
 #### 16. Student Dashboard
 
