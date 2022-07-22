@@ -68,7 +68,7 @@ In this section, we will outline the abstractions that we have decided to use an
 - `useApiCall` internally uses `useState` and `ApiServiceBuilder` to make the API call when the user calls the provided `#call` function.
 - Another file `useApiCall.types.ts` is used to store enums and types used in the hook such as status of the API call.
 
-### `useApiCall`
+### `useSnackbarAlert`
 
 > Located in `contexts/useSnackbarAlert`
 
