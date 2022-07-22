@@ -19,6 +19,7 @@
 ### Project Development
 - [Git Workflow](https://github.com/orbital-skylab/skylab-frontend/wiki/Git-Workflow)
 - [Issue Tracking](https://github.com/orbital-skylab/skylab-frontend/wiki/Issue-Tracking)
+- [Code Review Rubrics](https://github.com/orbital-skylab/skylab-frontend/wiki/Code-Review-Rubrics)
 - [System Testing](https://github.com/orbital-skylab/skylab-frontend/wiki/System-Testing)
 - [Continuous Integration and Deployment (CI/CD)](https://github.com/orbital-skylab/skylab-frontend/wiki/Continuous-Integration-and-Continuous-Deployment-(CI-CD))
 - [Abstractions](https://github.com/orbital-skylab/skylab-frontend/wiki/Abstractions)
