@@ -7,6 +7,7 @@
 
 ### Project Organization
 - [Folder Structure](https://github.com/orbital-skylab/skylab-frontend/wiki/Folder-Structure)
+- [Style Guide](https://github.com/orbital-skylab/skylab-frontend/wiki/Style-Guide)
 - [ESLint and Prettier](https://github.com/orbital-skylab/skylab-frontend/wiki/ESLint-and-Prettier)
 - [Tech Stack](https://github.com/orbital-skylab/skylab-frontend/wiki/Tech-Stack)
 - [Dependencies](https://github.com/orbital-skylab/skylab-frontend/wiki/Dependencies)
