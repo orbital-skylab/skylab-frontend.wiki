@@ -11,6 +11,7 @@ In this section, we will outline the abstractions that we have decided to use an
 | ApiServiceBuilder | A wrapper for API requests and utilizes a builder pattern      |
 | useFetch          | A wrapper using generics for fetching data that provides state |
 | useApiCall        | A wrapper for making delayed API calls that provides state     |
+| useSnackbarAlert        | A global context for success, error, warning or info messages     |
 
 ---
 
@@ -66,3 +67,16 @@ In this section, we will outline the abstractions that we have decided to use an
 - The implementation of this custom hook is inspired by `React Query`'s `useMutation` hook
 - `useApiCall` internally uses `useState` and `ApiServiceBuilder` to make the API call when the user calls the provided `#call` function.
 - Another file `useApiCall.types.ts` is used to store enums and types used in the hook such as status of the API call.
+
+### `useApiCall`
+
+> Located in `contexts/useSnackbarAlert`
+
+**What**: `useSnackbarAlert` is a context that makes it easy to display messages
+
+**Why**: If this was not implemented, the alternative would be to create a component and place it on every page that requires a message to the user. This would further be worsened if the component no longer would exist after an action (eg. a Table's row cannot hold the component as after deleting it, the message component would not render) as that must be resolved with prop drilling from a higher level component.
+
+**How**:
+
+- The `SnackbarAlert` component is added in a `useSnackbarAlert` wrapper context
+- Use the functions provided by the hook to set messages (eg. `const { useSuccess } = useSnackbarAlert();`)
