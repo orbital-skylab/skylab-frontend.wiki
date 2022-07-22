@@ -21,12 +21,14 @@ The conditions for approval of each criterion will be outlined below. Pull reque
 - [ ] Variable names are meaningful
 - [ ] Code is well organized
     - [ ] Types are all defined in one section at the top of the file
+    - [ ] Import statements should be organized at the top by Components, Hooks, Helpers, Types, Constants or other categories as necessary
     - [ ] Reusable logic is extracted into helper functions
 
 ### Efficiency
 - [ ] Loops are used instead of repeating steps
 - [ ] Reusable helper functions and components are used instead of copying or rewriting code
 - [ ] No slow asynchronous loops implemented - use Promise.all() instead
+- [ ] Make use of available [abstractions](https://github.com/orbital-skylab/skylab-frontend/wiki/Abstractions) where applicable
 
 ### Style (References: [Style Guide](https://github.com/orbital-skylab/skylab-frontend/wiki/Style-Guide), [Git Workflow](https://github.com/orbital-skylab/skylab-frontend/wiki/Git-Workflow))
 - [ ] Coding and Git conventions are strictly adhered to
