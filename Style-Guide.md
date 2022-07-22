@@ -90,18 +90,28 @@
     ```
     - Good Example :heavy_check_mark:
     ```
-    if (error) return console.error(error);
+    if (error) {
+        return console.error(error);
+    }
     ```
     
 2. All function parameters should have well-defined types (NOT any, Object, etc) 
     - Bad Example :x:
         ```
-        // hours and minutes have implicit `any` type
-        const getTodayAtTimeIso = (hours, minutes = 0) => {...}
+        // oldQuestion, setQuestion and atrribute have implicit `any` type
+        const generateHandleTextFieldChange = (
+            oldQuestion,
+            setQuestion,
+            attribute
+        ) => {...}
         ```
     - Good Example :heavy_check_mark: 
         ```
-        const getTodayAtTimeIso = (hours: number, minutes?: number) => {...}
+        const generateHandleTextFieldChange = (
+            oldQuestion: LeanQuestion,
+            setQuestion: (question: LeanQuestion) => void,
+            attribute: keyof Pick<LeanQuestion, "question" | "desc">
+        ) => {...}
         ```
 3. Avoid deep nesting (>3 levels of indentation)
 
