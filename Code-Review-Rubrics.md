@@ -28,7 +28,7 @@ The conditions for approval of each criterion will be outlined below. Pull reque
 - [ ] Reusable helper functions and components are used instead of copying or rewriting code
 - [ ] No slow asynchronous loops implemented - use Promise.all() instead
 
-### Style (reference: [Style Guide](https://github.com/orbital-skylab/skylab-frontend/wiki/Style-Guide))
+### Style (References: [Style Guide](https://github.com/orbital-skylab/skylab-frontend/wiki/Style-Guide), [Git Workflow](https://github.com/orbital-skylab/skylab-frontend/wiki/Git-Workflow))
 - [ ] Coding and Git conventions are strictly adhered to
 - [ ] Best Practices are followed as closely as possible
 
