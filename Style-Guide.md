@@ -15,7 +15,7 @@
             const variableName = ...
         }
         ```
-2. Use UPPER_CASE naming for constants
+2. Use UPPER_CASE naming for constants and enums
     - Bad Example :x:
     ```
     const navbarHeight = 64;
