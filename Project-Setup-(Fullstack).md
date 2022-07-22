@@ -20,7 +20,7 @@ DATABASE_URL=<Contact The Developers for the API Key>
 SHADOW_DATABASE_URL =<Contact The Developers for the API Key>
 ```
 
-## Start the full stack application
+## Start the fullstack application
 
 1. Create 2 terminal instances
 2. In one of the instances, ensure that you are in the `skylab-frontend` directory
