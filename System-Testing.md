@@ -1,6 +1,8 @@
-For our system, we primarily focused on two forms of testing:
+For our system, we primarily focused on four forms of testing:
 1. Automated unit tests with Jest
 2. Manual smoke testing
+3. Component testing with Cypress
+4. End-to-End testing with Cypress
 
 ### Unit Testing
 
@@ -22,3 +24,17 @@ Some of the tools that we used to conduct smoke tests are:
 - `Mokku` to mock data. This is useful when either the API is not ready or the current data in the database is not appropriate to test the UI and local state in a certain way. 
 
 We did not create a separate list just for smoke testing but rather we referenced our feature/user story list and used that to test various use cases for implemented features.
+
+### Component Testing
+Component testing focuses on ensuring that individual components behave correctly in isolation. In React, this usually involves rendering a component, passing appropriate props, and verifying that it renders and behaves as expected.
+
+Cypress is used for component testing along with its support for React testing. The goal of component testing is to test the logic of individual components, making sure that each one works correctly within the app.
+
+The file for component tests are found inside each of their respective folders. For example in the component A folder, the `componentA.tsx` file contains the React code for component A, and the `componentA.cy.tsx` file contains the component tests for it.
+
+The guiding principle used for creating test cases for both component and End-to-End testing is the same as the guiding principle of the React Testing Library: "The more your tests resemble the way your software is used, the more confidence they can give you."
+
+### End-to-End Testing
+End-to-End testing verifies that the entire application works as expected from the perspective of a user. Cypress is an excellent tool for E2E testing because it allows you to write tests that simulate real user interactions and ensure that the system behaves correctly in a real-world scenario.
+
+End-to-End test cases are found in the `e2e` folder in the `cypress` folder. Unlike component tests, where the environment is simulated, E2E tests directly visits the website to perform the tests.
