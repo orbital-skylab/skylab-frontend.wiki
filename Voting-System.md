@@ -50,7 +50,7 @@ The system is built with a **React component-driven architecture**, which is cen
 
 ### Component Factory Pattern
 
-The **Component Factory Pattern** is used to dynamically generate and render components based on configuration options. More on this [here]([link](https://github.com/orbital-skylab/skylab-frontend/wiki/Component-Factory))
+The **Component Factory Pattern** is used to dynamically generate and render components based on configuration options. More on this [here](https://github.com/orbital-skylab/skylab-frontend/wiki/Component-Factory)
 
 ### Customization Options to Component Mapping Object
 
