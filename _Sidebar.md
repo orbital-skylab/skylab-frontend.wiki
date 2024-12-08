@@ -8,7 +8,6 @@
 - [Folder Structure](https://github.com/orbital-skylab/skylab-frontend/wiki/Folder-Structure)
 - [Style Guide](https://github.com/orbital-skylab/skylab-frontend/wiki/Style-Guide)
 - [ESLint and Prettier](https://github.com/orbital-skylab/skylab-frontend/wiki/ESLint-and-Prettier)
-- [Tech Stack](https://github.com/orbital-skylab/skylab-frontend/wiki/Tech-Stack)
 - [Dependencies](https://github.com/orbital-skylab/skylab-frontend/wiki/Dependencies)
 
 ### Project Requirements
@@ -22,4 +21,6 @@
 - [System Testing](https://github.com/orbital-skylab/skylab-frontend/wiki/System-Testing)
 - [Continuous Integration and Deployment (CI/CD)](https://github.com/orbital-skylab/skylab-frontend/wiki/Continuous-Integration-and-Continuous-Deployment-(CI-CD))
 - [Abstractions](https://github.com/orbital-skylab/skylab-frontend/wiki/Abstractions)
+- [Voting System](https://github.com/orbital-skylab/skylab-frontend/wiki/Voting-System)
+- [Component Factory](https://github.com/orbital-skylab/skylab-frontend/wiki/Component-Factory)
 
