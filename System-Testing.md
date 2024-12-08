@@ -34,7 +34,17 @@ The file for component tests are found inside each of their respective folders. 
 
 The guiding principle used for creating test cases for both component and End-to-End testing is the same as the guiding principle of the React Testing Library: "The more your tests resemble the way your software is used, the more confidence they can give you."
 
+Run the tests with the following command:
+```
+npx cypress run --component
+```
 ### End-to-End Testing
 End-to-End testing verifies that the entire application works as expected from the perspective of a user. Cypress is an excellent tool for E2E testing because it allows you to write tests that simulate real user interactions and ensure that the system behaves correctly in a real-world scenario.
 
 End-to-End test cases are found in the `e2e` folder in the `cypress` folder. Unlike component tests, where the environment is simulated, E2E tests directly visits the website to perform the tests.
+
+Run the tests with the following command*:
+```
+npx cypress run
+```
+*Specify a folder path as the fourth word to only run tests in that folder
