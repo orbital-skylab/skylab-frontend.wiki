@@ -77,3 +77,18 @@ const DISPLAY_OPTIONS: Record<DISPLAY_TYPES, DisplayOption> = {
 };
 ```
 Each Enum value for the candidate display option is mapped to their respective React component. Additional details, such as description of each option in the example given can be added to the mapping if needed.
+
+## Component Tree
+Common components like wrappers, buttons, text fields, etc are not shown
+### Pages
+![image](https://github.com/user-attachments/assets/ee5cd1fb-a3ca-4e83-bbbb-5cb9a8fd4dd1)
+
+![image](https://github.com/user-attachments/assets/ac6e2328-4189-44e9-a8a5-f6da5c3d20ea)
+![image](https://github.com/user-attachments/assets/6a92108e-6631-41e9-abca-403a5392740e)
+![image](https://github.com/user-attachments/assets/21c98729-2737-448f-aa9a-44e1e6e96866)
+### Manage vote event page tabs
+![image](https://github.com/user-attachments/assets/8f55ed39-9c3e-4200-8e0b-643db821568f)
+![image](https://github.com/user-attachments/assets/c6b20f03-b3d2-4039-a677-76bca6d887a0)
+![image](https://github.com/user-attachments/assets/a0d90b2d-ac33-41f0-a546-fff4e5bad63a)
+![image](https://github.com/user-attachments/assets/0ac74511-7951-4589-82b1-8f2fca79ebab)
+
