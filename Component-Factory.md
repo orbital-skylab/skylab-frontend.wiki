@@ -3,6 +3,7 @@ The **Component Factory** is a factory design pattern used to dynamically genera
 This pattern makes it easier to manage different components without having to manually handle conditional logic for rendering. Instead, a configuration object is used to specify which components should be rendered and when.
 
 ## Key Concepts
+![image](https://github.com/user-attachments/assets/4194933c-c8db-49ca-8ea6-bec83004519d)
 
 1. **ComponentConfig**: Defines the configuration for each component. This includes:
    - `Component`: The React component to render.
@@ -39,6 +40,12 @@ export const createDynamicComponentFactory = (config: FactoryConfig) => ({
 
 #### Returns:
 - An array of React components that match the condition specified in their respective `condition` function.
+
+#### `generateItems` Function
+![image](https://github.com/user-attachments/assets/9535d38d-6d9f-4377-b050-86721fbd7f4a)
+1. The generateComponents function of a respective component factory is called
+2. For each ComponentConfig which is an array present in the FactoryConfig, check the condition to be rendered. If the condition is true, then get the required props needed for the component and create it with the props.
+3. Return all generated components
 
 ---
 
