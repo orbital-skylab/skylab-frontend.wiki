@@ -1,4 +1,4 @@
-The voting system is designed to be highly customizable, allowing administrators to configure vote events according to different requirements. This flexibility ensures that the system can adapt to a wide variety of voting scenarios. This was done as part of a Final Year Project, and the final report pdf can be found [here](https://dl.comp.nus.edu.sg/items/803da681-380b-4c28-8161-0c4c07a75abe) (Login with your NUS email and password).
+The voting system is designed to be highly customizable, allowing administrators to configure vote events according to different requirements. This flexibility ensures that the system can adapt to a wide variety of voting scenarios. This was done as part of a Final Year Project, and the final report pdf can be found [here](https://github.com/orbital-skylab/skylab-frontend/tree/staging/docs/FYP_Final_Reports).
 
 ## Pages Overview
 
